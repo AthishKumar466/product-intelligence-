@@ -1,0 +1,114 @@
+feature,mean_abs_shap
+installments,0.10679655122715664
+category: bed bath table,0.048275802374913204
+category: cool stuff,0.04445103355962303
+freight ratio,0.04294039551996463
+value,0.04229369366245601
+state: SP,0.03917996568399728
+delivery delay,0.03211550543337955
+review score,0.029238187313793525
+category: furniture decor,0.016239230871795657
+category: stationery,0.014855954881149665
+n items,0.014528324619395416
+n distinct products,0.013787635843127222
+category: toys,0.012524027967692314
+category: sports leisure,0.012263565469287394
+state: CE,0.007927298223169624
+category: fashion bags accessories,0.0065703811883643685
+category: auto,0.006025024476160985
+category: computers accessories,0.004273156351743899
+category: health beauty,0.003897324192721537
+category: telephony,0.003603840226126846
+category: garden tools,0.0022290590950902597
+category: small appliances,0.002103426783081655
+missing: value,0.0018657525120228684
+category: musical instruments,0.0017375542946530776
+category: home appliances,0.0015898380352821538
+category: consoles games,0.001568559881334974
+state: PR,0.001148737409754765
+state: MA,0.001069210423966797
+state: ES,0.0010578408088753792
+category: kitchen dining laundry garden furniture,0.0010562118931176636
+state: SC,0.0008046810347751653
+state: PI,0.0006150998066550314
+state: RJ,0.0005593467658842101
+state: DF,0.0005339771997672033
+state: BA,0.00043058982249230966
+state: MG,0.00040646581042475216
+category: perfumery,0.000380216670381221
+state: PA,0.0003660577376272608
+category: luggage accessories,0.0003519793399115809
+state: RS,0.0003485430046981495
+category: baby,0.00024649034326808446
+state: PE,0.0002219322767164627
+category: fashio female clothing,9.482379453795599e-05
+category: furniture bedroom,7.99399063057188e-05
+missing: n items,0.0
+category: furniture living room,0.0
+category: furniture mattress and upholstery,0.0
+category: food drink,0.0
+category: home confort,0.0
+category: food,0.0
+category: home appliances 2,0.0
+category: flowers,0.0
+category: fixed telephony,0.0
+category: home comfort 2,0.0
+category: music,0.0
+category: home construction,0.0
+category: pet shop,0.0
+category: tablets printing image,0.0
+missing: freight ratio,0.0
+missing: installments,0.0
+category: small appliances home oven and coffee,0.0
+category: signaling and security,0.0
+category: security and services,0.0
+category: party supplies,0.0
+category: housewares,0.0
+category: office furniture,0.0
+category: fashion sport,0.0
+category: missing,0.0
+category: market place,0.0
+category: la cuisine,0.0
+category: industry commerce and business,0.0
+category: fashion underwear beach,0.0
+category: drinks,0.0
+category: fashion shoes,0.0
+category: fashion male clothing,0.0
+state: AC,0.0
+state: AL,0.0
+category: audio,0.0
+category: arts and craftmanship,0.0
+category: art,0.0
+category: air conditioning,0.0
+category: agro industry and commerce,0.0
+state: TO,0.0
+state: AM,0.0
+state: SE,0.0
+state: RR,0.0
+state: RO,0.0
+state: RN,0.0
+state: PB,0.0
+state: MT,0.0
+state: MS,0.0
+state: GO,0.0
+category: books general interest,0.0
+category: books imported,0.0
+category: books technical,0.0
+category: costruction tools garden,0.0
+category: fashion childrens clothes,0.0
+missing: n distinct products,0.0
+category: electronics,0.0
+category: dvds blu ray,0.0
+state: AP,0.0
+category: diapers and hygiene,0.0
+category: costruction tools tools,0.0
+missing: delivery delay,0.0
+category: cds dvds musicals,0.0
+category: construction tools safety,0.0
+category: construction tools lights,0.0
+category: construction tools construction,0.0
+missing: review score,0.0
+category: computers,0.0
+category: cine photo,0.0
+category: christmas supplies,0.0
+category: watches gifts,0.0
