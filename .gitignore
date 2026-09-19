@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.DS_Store
+.claude/
+
+# Raw Kaggle dataset -- download separately, see README
+data/raw/*.csv
