@@ -200,8 +200,10 @@ with tab_simulator:
             # not what n_late * effect below assumes.
             tau_values = filtered["tau_late_effect"].to_numpy()
             mean_tau, ci_lo, ci_hi = bootstrap_mean_ci(tau_values)
-            uplift_pp = -mean_tau * fix_fraction
-            uplift_pp_lo, uplift_pp_hi = -ci_hi * fix_fraction, -ci_lo * fix_fraction
+            # Uplift per fixed late order: the slider changes how many orders
+            # are fixed (n_fixed below), not the gain from fixing each one.
+            uplift_pp = -mean_tau
+            uplift_pp_lo, uplift_pp_hi = -ci_hi, -ci_lo
 
             n_fixed = n_late * fix_fraction
             additional_repeat = n_fixed * (-mean_tau)
